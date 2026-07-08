@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Dataset & Pretrained models (large files)
+dataset/
+pretrained/
+cusdatasets/
+
+# Experiments & outputs
+exp/
+test_results/
+temp_eval_workspace/
+analysis_previews/
+debug_frames/
+vis_boxes/
+vis_boxes_gt/
+vis_boxes_pred/
+
+# Media outputs
+*.mp4
+*.jpg
+*.png
+*.tiff
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Platform
+platform_backend.zip
